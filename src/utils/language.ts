@@ -31,6 +31,7 @@ export const languageList = [
     'nl',
     'uk',
     'he',
+    'hu',
 ];
 
 // https://flagicons.lipis.dev/
@@ -65,4 +66,5 @@ export enum LanguageFlag {
     nl = 'nl',
     uk = 'ua',
     he = 'il',
+    hu = 'hu',
 }
